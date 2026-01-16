@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@200..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Egypt Flag Inspired Professional Palette */
+  /* Primary: Deep, official red */
+  --primary: 354 70% 45%;
+  --primary-foreground: 0 0% 100%;
+
+  /* Secondary: Gold/Sand for warmth and prestige */
+  --secondary: 43 96% 58%;
+  --secondary-foreground: 20 14% 4%;
+
+  /* Backgrounds: Clean White & Light Grays */
+  --background: 0 0% 98%;
+  --foreground: 240 10% 3.9%;
+  
+  --card: 0 0% 100%;
+  --card-foreground: 240 10% 3.9%;
+  
+  --popover: 0 0% 100%;
+  --popover-foreground: 240 10% 3.9%;
+  
+  --muted: 240 4.8% 95.9%;
+  --muted-foreground: 240 3.8% 46.1%;
+  
+  --accent: 240 4.8% 95.9%;
+  --accent-foreground: 240 5.9% 10%;
+  
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 0 0% 98%;
+
+  --border: 240 5.9% 90%;
+  --input: 240 5.9% 90%;
+  --ring: 354 70% 45%;
+  
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: 224 30% 12%;
+  --foreground: 0 0% 98%;
+  
+  --card: 224 30% 16%;
+  --card-foreground: 0 0% 98%;
+  
+  --popover: 224 30% 18%;
+  --popover-foreground: 0 0% 98%;
+  
+  --primary: 354 75% 60%;
+  --primary-foreground: 0 0% 100%;
+  
+  --secondary: 43 100% 55%;
+  --secondary-foreground: 20 14% 4%;
+  
+  --muted: 224 30% 22%;
+  --muted-foreground: 220 15% 80%;
+  
+  --accent: 224 30% 25%;
+  --accent-foreground: 0 0% 98%;
+  
+  --destructive: 0 75% 55%;
+  --destructive-foreground: 0 0% 100%;
+  
+  --border: 224 30% 30%;
+  --input: 224 30% 22%;
+  --ring: 354 75% 60%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Cairo', sans-serif;
+    direction: rtl; /* Essential for Arabic interface */
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Amiri', serif;
+  }
+}
+
+/* Custom Geometric Pattern Background */
+.bg-pattern {
+  background-color: hsl(var(--background));
+  background-image: radial-gradient(hsl(var(--primary)/0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Glass Effect */
+.glass {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.dark .glass {
+  background: rgba(0, 0, 0, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
